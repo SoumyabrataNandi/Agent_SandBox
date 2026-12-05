@@ -1,9 +1,24 @@
 {
   "sha": "64c74b055b7ccb1f5dd224e2a024efd2a37a85c9",
-  "date": "2026-12-04T06:00:03+00:00",
+  "date": "2026-12-05T14:27:09+00:00",
   "ok": false,
   "advisories": [
-    "RUSTSEC-2026-0543"
+    "RUSTSEC-2026-0543",
+    "RUSTSEC-2026-0633",
+    "RUSTSEC-2026-0634",
+    "RUSTSEC-2026-0635",
+    "RUSTSEC-2026-0636",
+    "RUSTSEC-2026-0637",
+    "RUSTSEC-2026-0638",
+    "RUSTSEC-2026-0639",
+    "RUSTSEC-2026-0640",
+    "RUSTSEC-2026-0641",
+    "RUSTSEC-2026-0642",
+    "RUSTSEC-2026-0643",
+    "RUSTSEC-2026-0644",
+    "RUSTSEC-2026-0646",
+    "RUSTSEC-2026-0647",
+    "RUSTSEC-2026-0648"
   ],
-  "run_id": "47277898134"
+  "run_id": "47530560861"
 }
